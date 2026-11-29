@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build site/data.json for the public weekly report from raw connector answers.
+"""Build data.json for the dashboard from raw ClickUp and Meta answers (saved by scripts/fetch_data.py).
+Account list, managers, target, typed-in numbers and onboarding status picks come from config.json.
 
 Usage: python3 build_data.py RAW_DIR OUT_JSON
 
@@ -7,13 +8,13 @@ RAW_DIR holds the answers saved by the nightly task:
   dir_<manager>.json       ClickUp clickup_filter_tasks answer ({"tasks": [...]}) for danica, genesis, marge, mark
   life_<metaId>.json       Meta ads_get_ad_entities answer, campaign level, date_preset maximum
   d30_<metaId>.json        Meta ads_get_ad_entities answer, campaign level, last_30d, time_increment 1
-  manual.json              list of typed-in docs from the dashboard store data/team/manual ({"id": task_id, ...})
+  manual.json              typed-in numbers from config.json manual_numbers ({"id": task_id, ...})
   ob_tasks.json            ClickUp clickup_filter_tasks answer for Mark's open onboarding tasks (list 901405982858)
   ob_task_<id>.json        clickup_get_task answer for each of those tasks (for date_created)
   ob_comments_<id>.json    clickup_get_task_comments answer for each of those tasks
-  ob_status.json           list of typed overall-status docs from the dashboard store data/team/ob_status ({"id": client key, "text", "pick", "by", "at"})
+  ob_status.json           onboarding status picks from config.json onboarding_status ({"id": client key, "pick"})
 A Meta file holding {"error": "..."} (or missing) means the account could not be read.
-Same rules as the Claude dashboard: only JN Conversion campaigns count, accounts with none are hidden,
+Rules: only JN Conversion campaigns count, accounts with none are hidden,
 cost per lead = spend / leads, last 7 days = 7 days ending on the last day of the 30-day pull; last 30 days = the whole daily pull.
 """
 import json, os, re, sys
@@ -21,9 +22,9 @@ from datetime import date, timedelta, datetime, timezone
 from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MANAGERS = [("danica", "Danica", "#0ea5a4"), ("genesis", "Genesis", "#f97316"),
-            ("marge", "Marge", "#8b5cf6"), ("mark", "Mark Pilio", "#2563eb")]
-TARGET = 140
+CFG = json.load(open(os.path.join(os.path.dirname(HERE), "config.json")))
+MANAGERS = [(m["key"], m["label"], m["color"]) for m in CFG["managers"]]
+TARGET = CFG["cpl_target"]
 JN = re.compile(r"^\s*JN\s+Conversions?\b", re.I)  # name must start with "JN Conversion"
 
 
@@ -90,9 +91,9 @@ def acct_totals(life, daily):
 
 
 # --- Mark Pilio onboarding (pre-launch) box -------------------------------------------------------
-# Same rules as the Claude dashboard's ob_mark loader.
-OB_LIST = "901405982858"          # ClickUp Onboarding > "OB - (Facebook Ads) - Cyle"
-OB_USER = "88234610"              # Mark Pillo
+# Onboarding box rules.
+OB_LIST = CFG["clickup"]["onboarding_list_id"]          # ClickUp Onboarding > "OB - (Facebook Ads) - Cyle"
+OB_USER = CFG["clickup"]["onboarding_user_id"]          # Mark Pillo
 OB_STAGES = [  # ClickUp status -> stage shown, in pipeline order
     ("to do", "Getting started"), ("waiting on client", "Waiting on client"), ("connect assets", "Connecting assets"),
     ("ad creation", "Creatives in progress"), ("done-waiting on domain", "Waiting on domain"),
@@ -117,8 +118,7 @@ def ob_date(ms):
 
 
 # Overall status picks set in the dashboard dropdown (data/team/ob_status docs, field "pick").
-OB_PICKS = {"waiting_client": "Waiting for client", "waiting_am": "Waiting for AM",
-            "os_progress": "Onboarding specialist in progress", "ready": "Ready to launch", "blocked": "On hold"}
+OB_PICKS = CFG["onboarding_status_choices"]
 
 
 def build_onboarding(raw, now=None):
@@ -195,7 +195,7 @@ def build_onboarding(raw, now=None):
 
 
 def main(raw, out):
-    amap = {str(m["task_id"]): m for m in json.load(open(os.path.join(HERE, "accounts_map.json")))}
+    amap = {str(m["task_id"]): m for m in CFG["accounts"]}
     manual = {str(m.get("id")): m for m in (load(os.path.join(raw, "manual.json")) or []) if isinstance(m, dict)}
     F = ["spend_all", "leads_all", "spend_30", "leads_30", "spend_7", "leads_7"]
     team = {f: 0.0 for f in F}

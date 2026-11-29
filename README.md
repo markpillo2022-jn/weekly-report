@@ -1,3 +1,9 @@
-# Weekly Ads Manager Report
+# FB Ads Team Dashboard
 
-View-only public copy of the team's weekly Meta ads dashboard. `index.html` renders `data.json`, which a scheduled task rebuilds every night at 12:00 AM Manila time with `tools/build_data.py` (steps in `tools/NIGHTLY.md`).
+Public view-only page: https://markpillo2022-jn.github.io/weekly-report/
+
+- `index.html` shows `data.json`, checks for new numbers every 10 minutes and has a Refresh button.
+- `.github/workflows/refresh.yml` runs every hour: `scripts/fetch_data.py` reads the ClickUp client directory and onboarding list, pulls Meta numbers for each client account, and `tools/build_data.py` writes `data.json`.
+- All account details live in `config.json`: managers, ClickUp ids, client accounts, the $140 cost per lead target, typed-in numbers for accounts Meta blocks, and the onboarding status picks.
+- Secrets (Settings > Secrets and variables > Actions): `META_ACCESS_TOKEN` (read only, about 60 days) and `CLICKUP_TOKEN`.
+- To pull new numbers now: open the page with `#owner` once, then use the "Pull new numbers from Meta" link (Actions > Refresh dashboard > Run workflow).
