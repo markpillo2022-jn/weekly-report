@@ -104,9 +104,9 @@ def main():
                                  {"filtering": json.dumps([{"field": "campaign.id", "operator": "IN", "value": chunk}])})
             status = {}
             for i in range(0, len(ids), 50):
-                body = http_json(f"https://graph.facebook.com/{META_API}/?" + urllib.parse.urlencode(
-                    {"ids": ",".join(ids[i:i + 50]), "fields": "effective_status"}))
-                status.update({k: v.get("effective_status") for k, v in body.items()})
+                rows = get(f"act_{act}/campaigns", {"fields": "id,effective_status", "limit": "100",
+                                                    "filtering": json.dumps([{"field": "id", "operator": "IN", "value": ids[i:i + 50]}])})
+                status.update({r["id"]: r.get("effective_status") for r in rows})
             for e in life:
                 e["effective_status"] = status.get(e["id"])
             acct = insights(act, "account", "maximum")
