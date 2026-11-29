@@ -3,7 +3,7 @@
 
 Usage: python3 build_data.py RAW_DIR OUT_JSON
 
-Clients, targets (ROAS multiple, or cost per lead in the account currency) and colors live in clients.json next to this file.
+Clients, targets (ROAS multiple, or cost per lead in the account currency) and colors live in fresh-fuel/config.json.
 RAW_DIR holds, for each client's ad account id <act>, the saved ads_get_ad_entities answers (or {"error": "..."}):
   d30_<act>.json   level campaign, date_preset last_30d, amount_spent > 0
   d14_<act>.json   level campaign, date_preset last_14d, amount_spent > 0
@@ -17,7 +17,7 @@ ROAS clients use omni_purchase_values; CPL clients use lead.
 import json, os, sys
 from datetime import datetime, timezone
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # fresh-fuel/
 r2 = lambda v: round(v + 0.0, 2)
 
 
@@ -56,8 +56,9 @@ def ratio(m, s, v):
 
 
 def main(raw, out_path):
-    clients = json.load(open(os.path.join(HERE, "clients.json")))
-    out = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "manager": "Mark Pilio", "clients": []}
+    CFG = json.load(open(os.path.join(HERE, "config.json")))
+    clients = CFG["clients"]
+    out = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "manager": CFG.get("manager", "Mark Pilio"), "clients": []}
     tot = {}
     for c in clients:
         m, act = c["metric"], c["act"]

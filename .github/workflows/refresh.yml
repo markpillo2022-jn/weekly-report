@@ -30,24 +30,33 @@ jobs:
           CLICKUP_TOKEN: ${{ secrets.CLICKUP_TOKEN }}
         run: python3 scripts/fetch_data.py
 
+      - name: Pull fresh Fresh Fuel numbers from Meta
+        if: ${{ !cancelled() && github.event_name != 'push' }}
+        env:
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+        run: python3 fresh-fuel/scripts/fetch_meta.py
+
       - name: Save the new numbers
-        if: github.event_name != 'push'
+        if: ${{ !cancelled() && github.event_name != 'push' }}
         run: |
           git config user.name "dashboard-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json
+          git add data.json fresh-fuel/data.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh numbers [skip ci]"
             for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
           fi
 
       - uses: actions/configure-pages@v5
+        if: ${{ !cancelled() }}
       - uses: actions/upload-pages-artifact@v3
+        if: ${{ !cancelled() }}
         with:
           path: .
 
   deploy:
     needs: refresh
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
