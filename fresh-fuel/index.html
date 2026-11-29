@@ -293,7 +293,7 @@
     const right = el('div', 'wam-headright');
     const fold = el('button', 'wam-fold'); fold.type = 'button';
     fold.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><span></span>';
-    fold.addEventListener('click', () => { setFold(c.key, !folded.has(c.key)); saveFold(); syncFoldAll(); });
+    fold.addEventListener('click', () => { setFold(c.key, opened.has(c.key)); saveFold(); syncFoldAll(); });
     right.append(chips, fold);
     head.append(id, right);
     const wrap = el('div', 'wam-tablewrap');
@@ -320,7 +320,7 @@
       tb.append(tr);
     });
     tb0.append(tb); wrap.append(tb0); wrap.id = 'camps-' + c.key; fold.setAttribute('aria-controls', wrap.id); sec.append(head, wrap);
-    applyFold(sec, folded.has(c.key));
+    applyFold(sec, !opened.has(c.key));
     return sec;
   }
 
@@ -339,27 +339,26 @@
     const tab = (location.hash || '#all').slice(1);
     show(d.clients.some((c) => c.key === tab) ? tab : 'all');
     const fa = el('button', 'wam-foldall'); fa.type = 'button'; fa.id = 'foldAll';
-    fa.addEventListener('click', () => { const hide = folded.size < d.clients.length; d.clients.forEach((c) => setFold(c.key, hide)); saveFold(); syncFoldAll(); });
+    fa.addEventListener('click', () => { const hide = opened.size > 0; d.clients.forEach((c) => setFold(c.key, hide)); saveFold(); syncFoldAll(); });
     tabs.append(fa); syncFoldAll();
   }
 
-  // Hide / show each client's campaign table. Remembered in this browser only.
-  let folded = new Set();
-  try { folded = new Set(JSON.parse(localStorage.getItem('ff-folded') || '[]')); } catch (e) {}
-  function saveFold() { try { localStorage.setItem('ff-folded', JSON.stringify([...folded])); } catch (e) {} }
+  // Hide / show each client's campaign table. Hidden at the start; boxes opened are remembered in this browser only.
+  let opened = new Set();
+  try { opened = new Set(JSON.parse(localStorage.getItem('ff-open') || '[]')); } catch (e) {}
+  function saveFold() { try { localStorage.setItem('ff-open', JSON.stringify([...opened])); } catch (e) {} }
   function applyFold(sec, on) {
     sec.classList.toggle('is-folded', on);
     const b = sec.querySelector('.wam-fold');
     if (b) { b.setAttribute('aria-expanded', on ? 'false' : 'true'); b.querySelector('span').textContent = on ? 'Show campaigns' : 'Hide campaigns'; }
   }
   function setFold(key, on) {
-    if (on) folded.add(key); else folded.delete(key);
+    if (on) opened.delete(key); else opened.add(key);
     document.querySelectorAll('.wam-mgr').forEach((s) => { if (s.dataset.mgr === key) applyFold(s, on); });
   }
   function syncFoldAll() {
     const fa = $('foldAll'); if (!fa) return;
-    const n = document.querySelectorAll('.wam-mgr').length;
-    fa.textContent = folded.size >= n && n ? 'Show all campaigns' : 'Hide all campaigns';
+    fa.textContent = document.querySelectorAll('.wam-mgr:not(.is-folded)').length ? 'Hide all campaigns' : 'Show all campaigns';
   }
 
   function show(key) {
