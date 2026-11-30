@@ -366,7 +366,7 @@
   },
   "ultimate-window": {
    "client": "Ultimate Window",
-   "pick": "ready"
+   "pick": "blocked"
   },
   "vesel-service": {
    "client": "Vesel Services",
