@@ -3,7 +3,7 @@ name: Refresh dashboard
 on:
   workflow_dispatch:        # the "Run workflow" button (what the page's #owner link opens)
   schedule:
-    - cron: "7 * * * *"     # every hour
+    - cron: "7,37 * * * *"  # every 30 min; GitHub often skips scheduled runs, so this keeps it about hourly or better
   push:
     branches: [main]
 
