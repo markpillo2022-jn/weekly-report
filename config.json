@@ -6,7 +6,7 @@
  "display_timezone": "America/Denver",
  "clickup": {
   "directory_list_id": "901415242260",
-  "directory_status": "active",
+  "directory_status": ["active", "canceling"],
   "facebook_status_field_id": "b9fc52f5-0993-4bc7-8b51-a0393b159008",
   "facebook_status_green_option": "c85f1a51-cf54-4e1d-959c-1024f142863a",
   "ads_specialist_field_id": "97fdfe84-32fc-402d-acce-85ccf9a7c06d",

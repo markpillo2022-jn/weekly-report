@@ -116,7 +116,8 @@ def main():
     for m in CFG["managers"]:
         cf = [{"field_id": c["facebook_status_field_id"], "operator": "=", "value": c["facebook_status_green_option"]},
               {"field_id": c["ads_specialist_field_id"], "operator": "ANY", "value": [m["clickup_user_id"]]}]
-        tasks = cu_tasks(c["directory_list_id"], {"statuses[]": c["directory_status"], "custom_fields": json.dumps(cf)})
+        sts = c["directory_status"] if isinstance(c["directory_status"], list) else [c["directory_status"]]
+        tasks = cu_tasks(c["directory_list_id"], {"statuses[]": sts, "custom_fields": json.dumps(cf)})
         save(raw, f"dir_{m['key']}.json", {"tasks": [flat(t) for t in tasks]})
         print(f"ClickUp {m['label']}: {len(tasks)} clients")
 
