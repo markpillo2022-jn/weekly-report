@@ -358,11 +358,11 @@
   },
   "mountain-vista": {
    "client": "Mountain Vista Roof System LLC",
-   "pick": "os_progress"
+   "pick": "waiting_client"
   },
   "south-alabama": {
    "client": "South Alabama Construction",
-   "pick": "waiting_client"
+   "pick": "waiting_am"
   },
   "ultimate-window": {
    "client": "Ultimate Window",
