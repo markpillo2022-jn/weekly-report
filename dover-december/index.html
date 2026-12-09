@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dover December Ad Proposal</title>
+<meta name="claude:search" content="A one-page December ad proposal for a local roofing company, written for an account manager to approve. It shows three holiday and winter Facebook ad mockups with their copy, a competitor ad scan, why current results dropped, and a checklist of what needs sign-off. Looks like a clean agency pitch sheet in green and near-black.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an agency pitch sheet for an AM to approve, calm and direct
+   IDEA the client's own ad set laid out like a Facebook feed, ready to sign off
+   PICTURE three ads shown as real feed posts, side by side, with their copy
+   COLOUR Dover brand: green #086738, bright #0FBC66, near-black #000804, white; holiday red only on tags inside the ads
+   TYPE Poppins (brand) + Inter
+   LAYOUT title + ask band, the three ads across, then why, competitors, plan, sign-off; stacks to one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c120e);--ink:light-dark(#0b130e,#e9f0eb);--mute:light-dark(#4d5a52,#a9b7ae);--line:light-dark(#dfe6e1,#26322b);--panel:light-dark(#f3f7f4,#141c17);--g:#086738;--gb:#0FBC66;--dk:#000804}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,4.4vw,50px);font-weight:800;text-wrap:balance}
+h2{font-size:clamp(24px,2.6vw,30px);font-weight:700;margin-bottom:18px;text-wrap:balance}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 12px}
+img{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.top{background:var(--dk);color:#fff}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end}
+.top .logo{background:#fff;border-radius:10px;padding:8px 12px;width:150px;margin-bottom:22px}
+.top p{color:#cfe0d5;font-size:17px;max-width:62ch}
+.ask{background:var(--g);border-radius:14px;padding:22px 24px}
+.ask b{display:block;font-family:Poppins,sans-serif;font-size:20px;margin-bottom:6px;color:#fff}
+.ask p{color:#e6f3ea;margin:0;font-size:16px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.stat{border-top:3px solid var(--gb);padding-top:10px}
+.stat .n{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(24px,3vw,34px);white-space:nowrap}
+.stat .l{font-size:14px;color:#b9cdc0}
+.ads{background:var(--panel)}
+.feed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:8px}
+.post{background:var(--bg);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.ph{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.av{width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.av img{width:34px}
+.ph b{font-size:14px;display:block}.ph small{font-size:13px;color:var(--mute)}
+.pt{padding:0 14px 12px;font-size:15px;white-space:pre-line}
+.pf{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;background:var(--panel);border-top:1px solid var(--line)}
+.pf small{font-size:13px;color:var(--mute);display:block}.pf b{font-size:15px}
+.btn{flex:none;background:light-dark(#e4e6eb,#2a332d);border-radius:8px;padding:8px 14px;font-weight:600;font-size:14px;white-space:nowrap}
+.meta{padding:14px;border-top:1px solid var(--line);font-size:14px;color:var(--mute);margin-top:auto}
+.meta b{color:var(--ink)}
+.badge{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--gb);color:var(--dk);margin-bottom:8px}
+.badge.alt{background:light-dark(#dfe6e1,#26322b);color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.why li{margin-bottom:10px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td:first-child{font-weight:600;white-space:nowrap}
+.gap{background:light-dark(#e8f7ee,#123222);border-left:4px solid var(--gb);padding:14px 18px;border-radius:8px;margin-top:18px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.step{background:var(--panel);border-radius:12px;padding:18px}
+.step .w{font-family:Poppins,sans-serif;font-weight:700;color:var(--g);font-size:15px;margin-bottom:6px}
+:root[data-theme=dark] .step .w{color:var(--gb)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .step .w{color:var(--gb)}}
+.sign li{margin-bottom:10px}
+.budget{max-width:860px;margin-top:12px}.budget td:last-child,.budget th:last-child{text-align:right}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:900px){.feed{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.top .wrap,.cols{grid-template-columns:minmax(0,1fr)}.feed{grid-template-columns:minmax(0,1fr)}.post{max-width:480px;margin-inline:auto;width:100%}}
+@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;white-space:normal}.stack td::before{content:attr(data-l);color:var(--mute);font-weight:600;flex:none}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <div>
+    <img class="logo" src="logo.png" alt="Dover Roofing">
+    <h1>December plan: six winter and holiday ads to bring cost per lead back down</h1>
+    <p>Our $1,000 off + price-match ad has run since Sept 1 and the Seacoast audience has seen it about 4 times each. Below are six new ads, ready to launch. Each one speaks to something Seacoast homeowners are dealing with this month: family coming home, ice dams, heading south, holiday bills. No local competitor is running these angles.</p>
+    <div class="stats">
+      <div class="stat"><div class="n">$321</div><div class="l">cost per lead, Dec 1–8</div></div>
+      <div class="stat"><div class="n">$35–85</div><div class="l">cost per lead, Sept–Oct</div></div>
+      <div class="stat"><div class="n">17.3k</div><div class="l">people reached, ~4× each</div></div>
+    </div>
+  </div>
+  <div class="ask"><b>For the AM: what we need from you</b><p>1. Approve the six ads, or mark any to drop.<br>2. Get the client's OK on the five items under "To confirm with the client" below.<br>The budget stays as planned at $1,500 for the month. We launch wave 1 within a day of your sign-off.</p></div>
+</div></header>
+
+<section class="band ads"><div class="wrap">
+  <h2>The six ads, as they'd appear in the feed</h2>
+  <div class="feed" id="feed"></div>
+  <p class="note">Photos are Dover's own job photos. All six run on the existing instant form. We run three at a time in two waves so each ad gets enough budget to be judged fairly.</p>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+  <div class="why">
+    <h2>Why results dropped</h2>
+    <ul>
+      <li><b>Same offer, same small audience.</b> One concept, 15 towns, 3 months. Sept–Oct converted 6–9% of form opens; Nov–Dec about 2%.</li>
+      <li><b>Q4 ad prices.</b> CPM rose from about $40 to $70–83, so each lead costs more even at the same response.</li>
+      <li><b>Too many quick changes.</b> Seven ads launched and paused within days, so none got a fair test.</li>
+      <li><b>Already fixed today:</b> wasted placements removed (Audience Network, Marketplace), ages set to 32–65+.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>What competitors are running now</h2>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>Advertiser</th><th>Angle</th></tr></thead>
+      <tbody id="comp"></tbody>
+    </table></div>
+    <div class="gap"><b>The gap:</b> no one is running a holiday deadline, a price lock, or a gift angle. Most push $0 down, which Dover already tried.</div>
+  </div>
+</div></section>
+
+<section class="band ads"><div class="wrap">
+  <h2>How we'd run it</h2>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>December budget</h2>
+  <p>We run within the client's monthly Facebook budget of <b>$1,500</b>. There's no increase. Spend stays at <b>$45/day</b> in the current lead-form campaign, and the new ads share that budget.</p>
+  <div class="scroll"><table class="stack budget">
+    <thead><tr><th>Period</th><th>What runs</th><th>Daily</th><th>Spend</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Period">Dec 1–9</td><td data-l="What runs">Current $1,000 off ad (already spent)</td><td data-l="Daily">$45</td><td data-l="Spend">$323</td></tr>
+      <tr><td data-l="Period">Dec 10–21</td><td data-l="What runs">Wave 1: ads 1–3 + current winner</td><td data-l="Daily">$45</td><td data-l="Spend">≈ $540</td></tr>
+      <tr><td data-l="Period">Dec 22–31</td><td data-l="What runs">Wave 2: ads 4–6 + best of wave 1</td><td data-l="Daily">$45</td><td data-l="Spend">≈ $450</td></tr>
+      <tr class="tot"><td data-l="Period"><b>December total</b></td><td data-l="What runs"></td><td data-l="Daily"></td><td data-l="Spend"><b>≈ $1,315 of $1,500</b></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Wave 2 continues Jan 1–4 on January's budget. We won't raise the budget until cost per lead is back under target.</p>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+  <div class="sign">
+    <h2>To confirm with the client</h2>
+    <p class="note">AM: please check these with Liza before launch.</p>
+    <ol>
+      <li><b>Price lock:</b> how long can Dover hold a December quote for a spring install? Is a deposit required?</li>
+      <li><b>Free roof check:</b> ads 2–5 offer a free winter roof check with photos. Can estimators handle extra visits in December, including for snowbirds who may not be home?</li>
+      <li><b>Stacking:</b> can the $1,000 off be combined with the price match (ad 6)?</li>
+      <li><b>Monthly payments:</b> is it OK to say "low monthly payments" through Wisetack without quoting a rate?</li>
+      <li><b>Phone number:</b> the trailer in ad 3 shows 603.498.5741; the main line is (603) 945-0912. Is that OK?</li>
+    </ol>
+  </div>
+  <div>
+    <h2>What success looks like</h2>
+    <p>Cost per lead under $120 within 2–3 weeks, then under $100 in January as holiday ad prices ease. We judge after 7 full days, not before, and keep the budget at $45/day until we hit the target.</p>
+    <p class="note">Figures from Meta Ads Manager, campaign "$1,000-Off leadform", Sept 1 – Dec 8, 2026. Competitor ads from the Meta Ad Library, active the week of Dec 7.</p>
+  </div>
+</div></section>
+
+<script>
+{
+const ads=[
+ {img:"01-holiday-price-lock.jpg",wave:1,text:"Thinking you'll deal with the roof in the spring? Lock in this year's price now. 🎄\n\nBook your free estimate by December 31 and we'll hold today's pricing for a spring install, plus $1,000 off. No rush, no pressure, no upsells. Just honest pricing from a local Seacoast crew with a GAF 50-year warranty.",head:"Lock 2026 Pricing + $1,000 Off",btn:"Get Quote",aud:"Ages 32–65+, Seacoast towns",why:"A real deadline before New Year's, and it answers \"I'll wait until spring.\""},
+ {img:"02-mom-and-dad.jpg",wave:1,text:"Home for the holidays? Take a look up at Mom and Dad's roof. 🎁\n\nMissing shingles, stains on the ceiling, gutters full of ice. Give them a worry-free winter with a free roof check from our local crew. We'll walk them through it honestly, no pressure and no upsells. If they need a new roof, they get $1,000 off.",head:"Give Mom & Dad a Safe Roof",btn:"Book Now",aud:"Ages 32–65+ (copy speaks to adult children)",why:"Reaches the younger group by pointing them at the 65+ homes that bring most of our leads."},
+ {img:"03-hosting-holidays.jpg",wave:1,text:"Hosting Christmas this year? 🎄\n\nThe last thing you want is a brown stain on the ceiling, or a bucket in the guest room, with the whole family over. Book a free roof check before the holidays and we'll tell you honestly what your roof needs, and what it doesn't.",head:"Free Roof Check Before the Holidays",btn:"Book Now",aud:"Ages 32–65+, Seacoast towns",why:"Ties the roof to a moment people are already planning for this month."},
+ {img:"04-icicles-warning.jpg",wave:2,text:"Big icicles on your gutters? They look pretty, but they usually mean ice dams. ❄️\n\nIce dams push water under your shingles and into your walls and ceilings. Book a free winter roof check before the next nor'easter rolls through the Seacoast. If you need a new roof, you'll get $1,000 off.",head:"Free Winter Roof Check",btn:"Book Now",aud:"Ages 32–65+, Seacoast towns",why:"Names a problem people can see from their driveway right now."},
+ {img:"05-snowbirds.jpg",wave:2,text:"Heading to Florida after the holidays? ☀️\n\nDon't leave your roof to chance while you're gone. Book a free roof check before you leave. We'll send the photos to your phone, so you're not worrying about snow load from 1,500 miles away.",head:"Free Roof Check Before You Head South",btn:"Book Now",aud:"Ages 32–65+ (copy speaks to snowbirds)",why:"Speaks directly to the 65+ group, which brings 20 of our 32 leads."},
+ {img:"06-holiday-bills.jpg",wave:2,text:"Between gifts, travel and heating bills, December adds up fast. 💸\n\nIf your roof can't wait, you don't have to pay it all at once. Get $1,000 off a new roof, low monthly payments through Wisetack, and we'll match any written quote. Honest pricing from a local crew.",head:"$1,000 Off + Low Monthly Payments",btn:"Get Quote",aud:"Ages 32–65+, Seacoast towns",why:"Answers the money worry head-on, where most competitors only say $0 down."}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('feed').innerHTML=ads.map((a,i)=>`<article class="post">
+ <div class="ph"><div class="av"><img src="logo.png" alt=""></div><div><b>Dover Roofing Contractors</b><small>Sponsored</small></div></div>
+ <div class="pt">${esc(a.text)}</div>
+ <img src="${a.img}" alt="Ad ${i+1}: ${esc(a.head)}" loading="lazy">
+ <div class="pf"><div><small>Instant form</small><b>${esc(a.head)}</b></div><span class="btn">${esc(a.btn)}</span></div>
+ <div class="meta"><span class="badge${a.wave==2?' alt':''}">Ad ${i+1} · Wave ${a.wave}</span><br><b>Audience:</b> ${esc(a.aud)}<br><b>Why it should work:</b> ${esc(a.why)}</div>
+</article>`).join('');
+const comp=[
+ ["Mandette Roofing","$0 down for your new roof (20+ ads)"],
+ ["Adam Vaillancourt","Flexible payments, insulation inspection"],
+ ["Tall Pine Roofing","$0 down, roof in 1 day"],
+ ["GM Construction","Get your roof winter-ready"],
+ ["Zhumas Roofing","Snowstorm alerts, \"time to replace?\" quiz"],
+ ["Elite Worx","New roof starting at $6,999"],
+ ["PINES Construction","Free roofing & siding estimates"]
+];
+document.getElementById('comp').innerHTML=comp.map(r=>`<tr><td data-l="Advertiser">${esc(r[0])}</td><td data-l="Angle">${esc(r[1])}</td></tr>`).join('');
+const steps=[
+ ["Wave 1 · Dec 10–21","Launch ads 1–3 (price lock, Mom & Dad, hosting) in the current ad set. Keep the current winner running."],
+ ["Days 1–7","No edits. Let Meta learn. Check daily that leads arrive in the CRM."],
+ ["Wave 2 · Dec 22–Jan 4","Keep the best wave 1 ad. Add ads 4–6 (icicles, snowbirds, holiday bills) in place of the two weakest."],
+ ["January","Retire the price lock after Dec 31. Keep the winners and scale only once cost per lead is under target."]
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><div class="w">${esc(s[0])}</div>${esc(s[1])}</div>`).join('');
+}
+</script>
+</body>
+</html>
