@@ -341,6 +341,18 @@
    "leads_30": 0,
    "spend_7": 0,
    "leads_7": 0
+  },
+  {
+   "id": "86bbwmg6e",
+   "at": "2026-12-14T16:06:03.577Z",
+   "by": "Mark",
+   "campaigns": 1,
+   "spend_all": 3257,
+   "leads_all": 22,
+   "spend_30": 670.92,
+   "leads_30": 3,
+   "spend_7": 115.49,
+   "leads_7": 1
   }
  ],
  "onboarding_status": {
