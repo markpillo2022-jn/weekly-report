@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:59:16+00:00",
+ "generated_at": "2026-12-14T13:57:36+00:00",
  "manager": "Mark Pilio",
  "clients": [
   {
@@ -15,7 +15,7 @@
     "campaigns": 24,
     "active": 7,
     "spend_all": 5208523.17,
-    "value_all": 30606681.97,
+    "value_all": 30608478.92,
     "roas_all": 5.88,
     "spend_30": 596012.01,
     "value_30": 2083975.35,
@@ -27,8 +27,8 @@
     "value_7": 238837.85,
     "roas_7": 4.83,
     "spend_mtd": 108519.05,
-    "value_mtd": 507443.68,
-    "roas_mtd": 4.68
+    "value_mtd": 509240.63,
+    "roas_mtd": 4.69
    },
    "rows": [
     {
@@ -87,8 +87,8 @@
      "active": true,
      "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/adsets?act=245358764356271&selected_campaign_ids=120228345908180681",
      "spend_all": 224700.15,
-     "value_all": 2441357.84,
-     "roas_all": 10.86,
+     "value_all": 2443154.8,
+     "roas_all": 10.87,
      "spend_30": 9086.09,
      "value_30": 111323.42,
      "roas_30": 12.25,
@@ -165,7 +165,7 @@
     "campaigns": 17,
     "active": 12,
     "spend_all": 576386.88,
-    "value_all": 821360.41,
+    "value_all": 821672.39,
     "roas_all": 1.43,
     "spend_30": 72301.71,
     "value_30": 123108.84,
@@ -177,8 +177,8 @@
     "value_7": 36477.6,
     "roas_7": 1.75,
     "spend_mtd": 34714.9,
-    "value_mtd": 57785.4,
-    "roas_mtd": 1.66
+    "value_mtd": 58097.38,
+    "roas_mtd": 1.67
    },
    "rows": [
     {
@@ -186,8 +186,8 @@
      "active": true,
      "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/adsets?act=262537100164817&selected_campaign_ids=120244792012900083",
      "spend_all": 77747.04,
-     "value_all": 160439.1,
-     "roas_all": 2.06,
+     "value_all": 160620.2,
+     "roas_all": 2.07,
      "spend_30": 25279.45,
      "value_30": 47606.06,
      "roas_30": 1.88,
@@ -271,7 +271,7 @@
      "active": true,
      "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/adsets?act=262537100164817&selected_campaign_ids=120240059001630083",
      "spend_all": 26336.06,
-     "value_all": 50518.14,
+     "value_all": 50649.02,
      "roas_all": 1.92,
      "spend_30": 2397.2,
      "value_30": 6458.74,
