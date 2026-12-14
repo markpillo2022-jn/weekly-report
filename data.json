@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-14T04:26:19+00:00",
+ "generated_at": "2026-12-14T06:41:25+00:00",
  "target": 140,
  "team": {
   "clients": 18,
-  "spend_all": 0.0,
-  "leads_all": 0,
-  "cpl_all": null,
-  "spend_30": 0.0,
-  "leads_30": 0,
-  "cpl_30": null,
-  "spend_7": 0.0,
-  "leads_7": 0,
-  "cpl_7": null
+  "spend_all": 66022.36,
+  "leads_all": 815,
+  "cpl_all": 81.01,
+  "spend_30": 4773.77,
+  "leads_30": 66,
+  "cpl_30": 72.33,
+  "spend_7": 1083.86,
+  "leads_7": 19,
+  "cpl_7": 57.05
  },
  "managers": [
   {
@@ -20,17 +20,81 @@
    "color": "#0ea5a4",
    "totals": {
     "clients": 8,
-    "spend_all": 0.0,
-    "leads_all": 0,
-    "cpl_all": null,
-    "spend_30": 0.0,
-    "leads_30": 0,
-    "cpl_30": null,
-    "spend_7": 0.0,
+    "spend_all": 9087.42,
+    "leads_all": 56,
+    "cpl_all": 162.28,
+    "spend_30": 747.56,
+    "leads_30": 4,
+    "cpl_30": 186.89,
+    "spend_7": 125.44,
     "leads_7": 0,
     "cpl_7": null
    },
    "rows": [
+    {
+     "account": "Rhoden Roofing",
+     "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=391201452004695",
+     "note": "",
+     "campaigns": 2,
+     "spend_all": 4828.7,
+     "leads_all": 51,
+     "cpl_all": 94.68,
+     "spend_30": 0.0,
+     "leads_30": 0,
+     "cpl_30": null,
+     "spend_7": 0.0,
+     "leads_7": 0,
+     "cpl_7": null,
+     "status": "ok"
+    },
+    {
+     "account": "4 Seasons Construction & Roofing",
+     "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=26227410460291898",
+     "note": "",
+     "campaigns": 1,
+     "spend_all": 2072.04,
+     "leads_all": 0,
+     "cpl_all": null,
+     "spend_30": 0.0,
+     "leads_30": 0,
+     "cpl_30": null,
+     "spend_7": 0.0,
+     "leads_7": 0,
+     "cpl_7": null,
+     "status": "ok"
+    },
+    {
+     "account": "Compass Roofing TX",
+     "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=1264892167722874",
+     "note": "",
+     "campaigns": 2,
+     "spend_all": 1261.66,
+     "leads_all": 1,
+     "cpl_all": 1261.66,
+     "spend_30": 0.0,
+     "leads_30": 0,
+     "cpl_30": null,
+     "spend_7": 0.0,
+     "leads_7": 0,
+     "cpl_7": null,
+     "status": "ok"
+    },
+    {
+     "account": "E-Z General & Roofing Contractors Inc",
+     "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=417316994259497",
+     "note": "",
+     "campaigns": 2,
+     "spend_all": 925.02,
+     "leads_all": 4,
+     "cpl_all": 231.25,
+     "spend_30": 747.56,
+     "leads_30": 4,
+     "cpl_30": 186.89,
+     "spend_7": 125.44,
+     "leads_7": 0,
+     "cpl_7": null,
+     "status": "ok"
+    },
     {
      "account": "Guardian Roofs",
      "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=341366557707951",
@@ -50,32 +114,8 @@
      "status": "na"
     },
     {
-     "account": "Rhoden Roofing",
-     "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=391201452004695",
-     "note": "Meta data could not be read on the last update",
-     "status": "na"
-    },
-    {
      "account": "ezroof",
      "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=238415254239741",
-     "note": "Meta data could not be read on the last update",
-     "status": "na"
-    },
-    {
-     "account": "4 Seasons Construction & Roofing",
-     "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=26227410460291898",
-     "note": "Meta data could not be read on the last update",
-     "status": "na"
-    },
-    {
-     "account": "Compass Roofing TX",
-     "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=1264892167722874",
-     "note": "Meta data could not be read on the last update",
-     "status": "na"
-    },
-    {
-     "account": "E-Z General & Roofing Contractors Inc",
-     "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=417316994259497",
      "note": "Meta data could not be read on the last update",
      "status": "na"
     }
@@ -87,17 +127,33 @@
    "color": "#f97316",
    "totals": {
     "clients": 4,
-    "spend_all": 0.0,
-    "leads_all": 0,
-    "cpl_all": null,
-    "spend_30": 0.0,
-    "leads_30": 0,
-    "cpl_30": null,
-    "spend_7": 0.0,
-    "leads_7": 0,
-    "cpl_7": null
+    "spend_all": 33910.78,
+    "leads_all": 599,
+    "cpl_all": 56.61,
+    "spend_30": 976.78,
+    "leads_30": 38,
+    "cpl_30": 25.7,
+    "spend_7": 226.81,
+    "leads_7": 15,
+    "cpl_7": 15.12
    },
    "rows": [
+    {
+     "account": "Whitney Roofing Inc.",
+     "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=570019316758756",
+     "note": "",
+     "campaigns": 5,
+     "spend_all": 33910.78,
+     "leads_all": 599,
+     "cpl_all": 56.61,
+     "spend_30": 976.78,
+     "leads_30": 38,
+     "cpl_30": 25.7,
+     "spend_7": 226.81,
+     "leads_7": 15,
+     "cpl_7": 15.12,
+     "status": "ok"
+    },
     {
      "account": "Columbia Contracting LLC",
      "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=552267082947887",
@@ -125,12 +181,6 @@
      "account": "AmeriSide Exteriors",
      "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=1236024245285829",
      "note": "Meta account 1236024245285829 not yet enabled for API access",
-     "status": "na"
-    },
-    {
-     "account": "Whitney Roofing Inc.",
-     "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=570019316758756",
-     "note": "Meta data could not be read on the last update",
      "status": "na"
     }
    ]
@@ -172,34 +222,64 @@
    "color": "#2563eb",
    "totals": {
     "clients": 4,
-    "spend_all": 0.0,
-    "leads_all": 0,
-    "cpl_all": null,
-    "spend_30": 0.0,
-    "leads_30": 0,
-    "cpl_30": null,
-    "spend_7": 0.0,
-    "leads_7": 0,
-    "cpl_7": null
+    "spend_all": 23024.16,
+    "leads_all": 160,
+    "cpl_all": 143.9,
+    "spend_30": 3049.43,
+    "leads_30": 24,
+    "cpl_30": 127.06,
+    "spend_7": 731.61,
+    "leads_7": 4,
+    "cpl_7": 182.9
    },
    "rows": [
     {
      "account": "Dover Roofing",
      "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=399005786516395",
-     "note": "Meta data could not be read on the last update",
-     "status": "na"
+     "note": "",
+     "campaigns": 6,
+     "spend_all": 13997.96,
+     "leads_all": 84,
+     "cpl_all": 166.64,
+     "spend_30": 1333.79,
+     "leads_30": 6,
+     "cpl_30": 222.3,
+     "spend_7": 320.02,
+     "leads_7": 1,
+     "cpl_7": 320.02,
+     "status": "ok"
     },
     {
      "account": "Joostens Roofing inc",
      "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=1940893346503186",
-     "note": "Meta data could not be read on the last update",
-     "status": "na"
+     "note": "",
+     "campaigns": 1,
+     "spend_all": 7101.67,
+     "leads_all": 64,
+     "cpl_all": 110.96,
+     "spend_30": 583.16,
+     "leads_30": 8,
+     "cpl_30": 72.89,
+     "spend_7": 139.91,
+     "leads_7": 2,
+     "cpl_7": 69.95,
+     "status": "ok"
     },
     {
      "account": "Gulf States Roofing & Construction Inc",
      "ads_url": "https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=1296626455303534",
-     "note": "Meta data could not be read on the last update",
-     "status": "na"
+     "note": "",
+     "campaigns": 1,
+     "spend_all": 1924.53,
+     "leads_all": 12,
+     "cpl_all": 160.38,
+     "spend_30": 1132.48,
+     "leads_30": 10,
+     "cpl_30": 113.25,
+     "spend_7": 271.68,
+     "leads_7": 1,
+     "cpl_7": 271.68,
+     "status": "ok"
     },
     {
      "account": "Chamblee Fence Company",
